@@ -2,7 +2,7 @@
 
 On this coding excersice you will be analyzing 8 common sorting algorithms. Make sure that you document you conclusions in the [Conclusions](#conclusions) section.
 
-Follow instructions from the `Let's code` section at:
+Follow instructions for implementation and conclusions from the `Let's code` section at:
 https://talks.obedmr.com/content/data-structures/sorting/sorting.html
 
 Include your profile code that you implemented at [ds-profiler](https://github.com/CodersSquad/ds-profiler).
